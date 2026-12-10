@@ -1,0 +1,5 @@
+{
+  "schema_version": "1.0",
+  "description": "Empty starter dataset. Add only source-verified incident records; see README.md for evidence rules.",
+  "incidents": []
+}
